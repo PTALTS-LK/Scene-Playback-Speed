@@ -1,0 +1,17 @@
+# 上游 1.7.43 原始快照，仅本地对照基线，不入库
+raw-plugin/
+
+# Python
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+
+# 构建产物
+build/
+dist/
+*.zip
+
+# Blender
+*.blend1
+*.blend2

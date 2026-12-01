@@ -1,0 +1,28 @@
+schema_version = "1.0.0"
+
+id = "scene_playback_speed"
+version = "1.7.43+lkrmk.0.0.1"
+name = "Scene Playback Speed"
+tagline = "Smooth sequencer playback speed and pause detection"
+maintainer = "Andre (original author), enhanced by PTALTS-LK"
+type = "add-on"
+tags = ["Sequencer"]
+website = "https://github.com/PTALTS-LK/Scene-Playback-Speed"
+support = "https://github.com/PTALTS-LK/Scene-Playback-Speed/issues"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Andre", "2026 PTALTS-LK"]
+
+[permissions]
+files = "Read sequencer media files for pause detection"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/.ruff_cache/",
+  "/raw-plugin/",
+  "/.gitignore",
+  "/*.zip",
+  "*.pyc",
+]
