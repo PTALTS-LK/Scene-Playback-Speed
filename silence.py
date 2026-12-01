@@ -840,6 +840,8 @@ class VSE_OT_jump_pause(Operator):
 
     def execute(self, context):
         scene = compat.sequencer_scene(context)
+        if scene is None:
+            return {"CANCELLED"}
         ranges = pause_ranges_from_scene(scene)
         if not ranges:
             self.report({"WARNING"}, "No pause marks. Run Detect Pauses first")
@@ -864,6 +866,8 @@ class VSE_OT_select_pauses(Operator):
 
     def execute(self, context):
         scene = compat.sequencer_scene(context)
+        if scene is None:
+            return {"CANCELLED"}
         editor = scene.sequence_editor
         if editor is None:
             return {"CANCELLED"}
